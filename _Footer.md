@@ -1,1 +1,1 @@
-Custom footer goes here :100: 
+Custom footer goes here :information_source: 
