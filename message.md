@@ -1,3 +1,9 @@
+```yaml
+aliases:
+  en: ['message']
+definitions:
+  en: Certain influence.
+```
 ## source1
 ```yaml
 {'date': {'*': '_:creation-date#isodate'},
