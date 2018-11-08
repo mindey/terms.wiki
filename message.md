@@ -16,7 +16,6 @@ definitions:
 ```yaml
 '_:extends': _:message#version-1
 date: {'*': '_:creation-date#isodate'}
-recipient: {'*': 'WD:Q1339255'}
 ```
 
 ## source2
