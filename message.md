@@ -29,3 +29,8 @@ recipient: {'*': 'WD:Q1339255'}
     '*': '_:message'}],
   '*': ''}
 ```
+
+## @api.telegram.org
+```yaml
+"_:extends": _:message
+```
