@@ -30,7 +30,7 @@ recipient: {'*': 'WD:Q1339255'}
   '*': ''}
 ```
 
-## -api.telegram.org
+## -api.telegram.org~_.
 ```yaml
 '_:extends': _:message#version-1
 ```
