@@ -32,6 +32,6 @@ recipient: {'*': 'WD:Q1339255'}
 
 ## source3
 ```yaml
-'_:origin': api.telegram.org
 '_:extends': _:message#version-1
+'_:origin': api.telegram.org
 ```
