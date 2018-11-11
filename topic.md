@@ -1,5 +1,5 @@
 ## halfbakery
 ```yaml
 '_:extends': IN:wefindx/idea#halfbakery
-'_:emiters': PyPI:halfbakery.load_ideas
+'_:harvest': PyPI:halfbakery.sync_ideas
 ```
