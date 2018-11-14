@@ -1,1 +1,1 @@
-Let Everything Exist `*`
+Let Everything Exist `*` More info: [metaformat](https://book.mindey.com/metaformat/0001-metaform-philosophy/0001-metaform-philosophy.html).
