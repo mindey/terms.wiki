@@ -2,7 +2,7 @@
 ```yaml
 '_:extends': IN:wefindx/idea#halfbakery
 '_:emitter': PyPI:metadrive.halfbakery.generate
-'_:actions:'
+'_:actions':
   addnote: <text> - Creates an annotation to a Halfbakery idea.
   delete: <idea_url> - Deletes own Halfbakery idea.
   delnote: <anno_url> - Deletes own annotation from Halfbakery.
