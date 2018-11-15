@@ -3,5 +3,9 @@
 '_:extends': IN:wefindx/idea#halfbakery
 '_:emitter': PyPI:metadrive.halfbakery.generate
 author:
+  '*': '_:author'
+  date: {'*': '_:creation-date#isodate'}
+  userlink: {'*': '_:userlink#url'}
+  username: {'*': '_:username#string'}
   last_modified: {'*': '_:last-updated#isodate'}
 ```
