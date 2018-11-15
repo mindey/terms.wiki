@@ -8,9 +8,5 @@ author:
   userlink: {'*': '_:userlink#url'}
   username: {'*': '_:username#string'}
   last_modified: {'*': '_:last-updated#isodate'}
-votes:
-  "*": "_:vote"
-  negative: {'*': '_:positive-vote-count#integer'}                                                
-  positive: {'*': '_:negative-vote-count#integer'}
 meal: {'*': '::mindey/halfbakery-meal#decimal'}
 ```
