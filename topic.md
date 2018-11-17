@@ -23,4 +23,9 @@ meal: {'*': '::mindey/halfbakery-meal#decimal'}
 ```yaml
 '_:extends': IN:wefindx/topic#metaculuscom
 '_:emitter': PyPI:metadrive.metaculus.generate
+title: {'*': '_:title'}
+description: {'*': '_:body-text'}
+author: {'*': '_:author'}
+created_time: {'*': '_:creation-date#isodate'}
+last_activity_time: {'*': '_:last-updated#isodate'}
 ```
