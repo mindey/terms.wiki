@@ -18,3 +18,9 @@ author:
   last_modified: {'*': '_:last-updated#isodate'}
 meal: {'*': '::mindey/halfbakery-meal#decimal'}
 ```
+
+## metaculus
+```yaml
+'_:extends': IN:wefindx/topic#metaculuscom
+'_:emitter': PyPI:metadrive.metaculus.generate
+```
