@@ -19,7 +19,7 @@ author:
 meal: {'*': '::mindey/halfbakery-meal#decimal'}
 ```
 
-## metaculus
+## metaculus.com
 ```yaml
 '_:extends': IN:wefindx/topic#metaculuscom
 '_:emitter': PyPI:metadrive.metaculus.generate
