@@ -1,3 +1,18 @@
+## linkedin
+```yaml
+'_:emitter': PyPI:metadrive.linkedin.generate
+'_:actions':
+  comment: <text> - Creates an comment to a post.
+body: {'*': '_:body-text#string'}
+comments:
+- {'*': ''}
+date: {'*': '_:creation-date#isodate'}
+logged: {'*': '_:logging-date#isodate'}
+mentioned_by: {'*': '_:like-voter'}
+shared_by: {'*': '_:author'}
+url: {'*': '_:url#url'}
+```
+
 ## halfbakery
 ```yaml
 '_:extends': IN:wefindx/idea#halfbakery
