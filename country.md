@@ -19,5 +19,5 @@ neighbor:
   '@direction': {'*': '_:geo-direction'}
   '@name': {'*': '_:name'}
 rank: {'*': '_:rank#integer'}
-year: {'*': '_:date#isoformat'}
+year: {'*': '_:date#integer'}
 ```
