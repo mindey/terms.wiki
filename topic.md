@@ -5,7 +5,7 @@
   comment: <text> - Creates an comment to a post.
 body: {'*': '_:body-text#string'}
 comments:
-- {'*': ''}
+- {'*': '_:comment'}
 date: {'*': '_:creation-date#isodate'}
 logged: {'*': '_:logging-date#isodate'}
 mentioned_by: {'*': '_:like-voter'}
