@@ -44,3 +44,16 @@ author: {'*': '_:author'}
 created_time: {'*': '_:creation-date#isodate'}
 last_activity_time: {'*': '_:last-updated#isodate'}
 ```
+
+## gazette
+```yaml
+'*': ''
+background_image: {'*': '_:cover-image'}
+news:
+- '*': ''
+  id: {'*': '_:ID'}
+  source: {'*': '_:ID'}
+  time: {'*': '_:creation-date'}
+  title: {'*': '_:title'}
+topic: {'*': '_:topic'}
+```
