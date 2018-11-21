@@ -53,7 +53,7 @@ news:
 - '*': ''
   id: {'*': '_:ID'}
   source: {'*': '_:ID'}
-  time: {'*': '_:creation-date'}
+  time: {'*': '_:creation-date#isodate'}
   title: {'*': '_:title'}
 topic: {'*': '_:topic'}
 ```
