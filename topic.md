@@ -56,4 +56,6 @@ news:
   time: {'*': '_:creation-date#isodate'}
   title: {'*': '_:title'}
 topic: {'*': '_:topic'}
+publish_time: {'*': '_:creation-date#isodate'}
+votes: {'_:vote'}
 ```
