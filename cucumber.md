@@ -7,7 +7,7 @@ aliases:
 ```
 
 ## xtrandard
-```yaml
+```dict
 {'a': {'*': '::mindey/cucumber#decimal'},
  'b': {'*': 'space', 'c': {'*': 'user#string'}},
  'd': [{'*': 'observations',
