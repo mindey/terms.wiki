@@ -1,3 +1,8 @@
+## infinity
+```yaml
+'_:emitter': PyPI:metadrive.infinity.generate
+```
+
 ## linkedin
 ```yaml
 '_:emitter': PyPI:metadrive.linkedin.generate
