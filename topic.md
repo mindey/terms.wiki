@@ -5,7 +5,7 @@
 
 ## linkedin
 ```yaml
-'_:emitter': PyPI:metadrive.linkedin.generate
+'_:emitter': PyPI:linkedindb.generate
 '_:actions':
   comment: <text> - Creates an comment to a post.
 body: {'*': '_:body-text#string'}
@@ -42,7 +42,7 @@ meal: {'*': '::mindey/halfbakery-meal#decimal'}
 ## metaculus
 ```yaml
 '_:extends': IN:wefindx/topic#metaculuscom
-'_:emitter': PyPI:metadrive.metaculus.generate
+'_:emitter': PyPI:metaculus.generate
 title: {'*': '_:title'}
 description: {'*': '_:body-text'}
 author: {'*': '_:author'}
