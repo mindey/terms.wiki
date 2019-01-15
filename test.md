@@ -4,7 +4,7 @@ aliases:
 ```
 
 ## ha
-```json
+```dict
 [{'*': '',
   'background_image': {'*': ''},
   'news': [{'*': '',
