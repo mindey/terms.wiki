@@ -4,7 +4,7 @@ aliases:
 ```
 
 ## ha
-```yaml
+```json
 [{'*': '',
   'background_image': {'*': ''},
   'news': [{'*': '',
