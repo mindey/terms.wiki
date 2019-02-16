@@ -21,7 +21,7 @@ url: {'*': '_:url#url'}
 ## halfbakery
 ```yaml
 '_:extends': IN:wefindx/idea#halfbakery
-'_:emitter': PyPI:halfbakery.generate
+'_:emitter': PyPI:halfbakery._harvest
 '_:actions':
   addnote: <text> - Creates an annotation to an idea.
   delete: <idea_url> - Deletes own idea.
