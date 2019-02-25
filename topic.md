@@ -42,7 +42,7 @@ meal: {'*': '::mindey/halfbakery-meal#decimal'}
 ## metaculus
 ```yaml
 '_:extends': IN:wefindx/topic#metaculuscom
-'_:emitter': PyPI:metaculus.generate
+'_:emitter': PyPI:metaculus._harvest
 title: {'*': '_:title'}
 description: {'*': '_:body-text'}
 author: {'*': '_:author'}
