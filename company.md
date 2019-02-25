@@ -5,5 +5,5 @@ aliases:
 
 ## verslilietuva
 ```yaml
-'_:emitter': PyPI:verslilietuvadb.export
+'_:emitter': PyPI:verslilietuvadb._harvest
 ```
