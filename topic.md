@@ -5,7 +5,7 @@
 
 ## linkedin
 ```yaml
-'_:emitter': PyPI:linkedindb._harvest
+'_:emitter': PyPI:linkedin_driver.Post._filter
 '_:actions':
   comment: <text> - Creates an comment to a post.
 body: {'*': '_:body-text#string'}
