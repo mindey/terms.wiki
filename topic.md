@@ -8,14 +8,42 @@
 '_:emitter': PyPI:linkedin_driver._harvest
 '_:actions':
   comment: <text> - Creates an comment to a post.
-body: {'*': '_:body-text#string'}
-comments:
-- {'*': '_:comment'}
-date: {'*': '_:creation-date#isodate'}
-logged: {'*': '_:logging-date#isodate'}
-mentioned_by: {'*': '_:like-voter'}
-shared_by: {'*': '_:author'}
-url: {'*': '_:url#url'}
+'*': _:topic#obj
+author_status:
+  '*': _:online-status#string
+body:
+  '*': _:body-text#string
+date:
+  '*': _:date#isodate
+logged:
+  '*': _:logging-date#isodate
+media:
+  '*': _:media#obj
+  author_image:
+    '*': _:user-image#url
+  author_image_data:
+    '*': _:user-image#base64
+  media_link:
+    '*': _:media-url#string
+  media_subtitle:
+    '*': _:media-subtitle#string
+  media_title:
+    '*': _:media-title#string
+  post_image:
+    '*': _:cover-image#url
+  post_image_data:
+    '*': _:cover-image#base64
+mentioned_by:
+  '*': _:mentioned-by#url
+stats:
+  '*': _:statistics#obj
+  comments_count:
+    '*': _:number-of-comments#integer
+  likes_count:
+    '*': _:number-of-likes#integer
+url:
+  '*': _:url#url
+
 ```
 
 ## halfbakery
