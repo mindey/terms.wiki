@@ -1,10 +1,11 @@
 ```yaml
 aliases:
   en: test
+  lt: testas
 ```
 
-## ha
-```dict
+# ha
+```
 [{'*': '',
   'background_image': {'*': ''},
   'news': [{'*': '',
@@ -15,8 +16,8 @@ aliases:
   'topic': [{'*': '', 'tag': {'*': ''}}]}]
 ```
 
-## ho
-```yaml
+# ho
+```
 - '*': ''
   background_image: {'*': ''}
   news:
@@ -28,4 +29,9 @@ aliases:
   topic:
   - '*': ''
     tag: {'*': ''}
+```
+
+# mi
+```
+{"a": {"*": "b"}}
 ```
