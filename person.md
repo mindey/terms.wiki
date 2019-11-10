@@ -6,3 +6,12 @@
  'birthdate': {'*': 'http://schema.org/birthDate|to.isodate'},
  'spouse': {'*': 'http://schema.org/spouse'}}
 ```
+
+# jsonld-person
+```yaml
+{'*': 'https://json-ld.org/contexts/person.jsonld',
+ 'url': {'*': '@id'},
+ 'fullname': {'*': 'name'},
+ 'birthdate': {'*': 'born'},
+ 'spouse': {'*': 'spouse'}}
+```
